@@ -65,5 +65,3 @@ The main goal of this project is to reduce food wastage, improve meal planning, 
 Bhojan Buddy aims to support better food management in hostel messes by helping organizers understand meal demand and make more informed planning decisions.
 
 ---
-
-*Built as a student project to explore practical web development and smarter hostel food management.*
